@@ -1,0 +1,14 @@
+# 실행 파일
+hello
+vec_add
+*.exe
+
+# nvcc 중간 산출물
+*.o
+*.ii
+*.cubin
+*.fatbin
+*.ptx
+
+.ipynb_checkpoints/
+.DS_Store
